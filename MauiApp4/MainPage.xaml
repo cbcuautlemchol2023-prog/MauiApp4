@@ -1,0 +1,123 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp4.MainPage"
+             Title="Refacciones para Bicicletas">
+
+    <ScrollView>
+
+        <VerticalStackLayout Padding="20" Spacing="15">
+
+            <Image
+                Source="bicicleta.png"
+                HeightRequest="200"
+                Aspect="AspectFit"/>
+
+            <Label
+                Text="🚴 REFACCIONES PARA BICICLETAS"
+                FontSize="28"
+                FontAttributes="Bold"
+                HorizontalOptions="Center"/>
+
+            <Label
+                Text="Encuentra los mejores componentes para tu bicicleta"
+                FontSize="16"
+                HorizontalOptions="Center"/>
+
+            <BoxView HeightRequest="2"/>
+
+            <Label
+                Text="🛑 Frenos de Disco"
+                FontSize="22"
+                FontAttributes="Bold"/>
+
+            <Image
+                Source="freno.png"
+                HeightRequest="150"
+                Aspect="AspectFit"/>
+
+            <Label
+                Text="Sistema de frenado de alto rendimiento para bicicletas de montaña."/>
+
+            <Label
+                Text="Precio: $850 MXN"
+                TextColor="Green"/>
+
+            <Button
+                Text="Agregar al carrito"
+                Clicked="AgregarFreno"/>
+
+            <BoxView HeightRequest="2"/>
+
+            <Label
+                Text="⛓ Cadena Shimano"
+                FontSize="22"
+                FontAttributes="Bold"/>
+
+            <Image
+                Source="cadena.png"
+                HeightRequest="150"
+                Aspect="AspectFit"/>
+
+            <Label
+                Text="Cadena reforzada compatible con transmisiones de 11 velocidades."/>
+
+            <Label
+                Text="Precio: $450 MXN"
+                TextColor="Green"/>
+
+            <Button
+                Text="Agregar al carrito"
+                Clicked="AgregarCadena"/>
+
+            <BoxView HeightRequest="2"/>
+
+            <Label
+                Text="⚫ Llanta MTB 29"
+                FontSize="22"
+                FontAttributes="Bold"/>
+
+            <Image
+                Source="llanta.png"
+                HeightRequest="150"
+                Aspect="AspectFit"/>
+
+            <Label
+                Text="Llanta para montaña con excelente tracción y resistencia."/>
+
+            <Label
+                Text="Precio: $700 MXN"
+                TextColor="Green"/>
+
+            <Button
+                Text="Agregar al carrito"
+                Clicked="AgregarLlanta"/>
+
+            <BoxView HeightRequest="2"/>
+
+            <Label
+                Text="🦶 Pedales de Aluminio"
+                FontSize="22"
+                FontAttributes="Bold"/>
+
+            <Image
+                Source="pedal.png"
+                HeightRequest="150"
+                Aspect="AspectFit"/>
+
+            <Label
+                Text="Pedales ligeros fabricados en aluminio de alta resistencia."/>
+
+            <Label
+                Text="Precio: $350 MXN"
+                TextColor="Green"/>
+
+            <Button
+                Text="Agregar al carrito"
+                Clicked="AgregarPedal"/>
+
+        </VerticalStackLayout>
+
+    </ScrollView>
+
+</ContentPage>
